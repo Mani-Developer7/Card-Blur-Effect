@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<style>
+  *{
+  border: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  height: 90vh;
+  font-size: 14px;
+  background: #ebebeb;
+  font-family: 'Montserrat', sans-serif;
+}
+.hero-section{
+  align-items: center;
+  display: flex;
+  min-height: 90vh;
+  justify-content: center;
+}
+.card-grid{
+  display: inline-flex;
+  grid-column-gap: 40px;
+}
+.card{
+  position: relative;
+  width: 300px;
+  height: 450px;
+  transition: .8s ease-out;
+  border-radius: 20px;
+  background-image: linear-gradient(15deg, #0f4667 0%, #2a6973 150%);
+} 
+.card:hover{
+  box-shadow: 2px 30px 30px rgba(0,0,0,0.5);
+}
+.card__background{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  top: 0;
+  background-size: cover;
+  background-position: center;
+  border-radius: 24px;
+  transform-origin: center;
+  transform: scale(1) translateZ(0);
+  transition: filter 200ms linear, transform 200ms linear;
+  filter: brightness(0.75) saturate(1.2) contrast(0.85);
+}
+
+.card__content{
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 24px;
+}
+
+.card__heading{
+  color: #fff;
+  font-size: 1.9rem;
+  line-height: 1.4;
+  width: 80%;
+  font-weight: normal;
+}
+
+.card__category{
+  position: absolute;
+  left: 35%;
+  top: 14em;
+  color: #fff;
+  font-size: 26px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.card:hover .card__background{
+  transform: scale(1.05) translateZ(0);
+}
+.card-grid:hover > .card:not(:hover), .card__content:not(:hover) .card__background{
+  filter: brightness(0.8) saturate(1  ) contrast(1.2) blur(10px);
+}
+
+</style>
+<body>
+<br>
+<section class="hero-section">
+  <div class="card-grid">
+    <a class="card" href="#">
+      <div class="card__background" style="background-image: url(https://www.sony-mea.com/image/86ef18640c4199cc7ce7150a5143460a?fmt=png-alpha&wid=660&hei=660)"></div>
+      <div class="card__content">
+        <h3 class="card__heading">Solo 3 Headphones</h3>
+        <p class="card__category">$199.95</p>
+      </div>
+    </a>
+    <a class="card" href="#">
+      <div class="card__background" style="background-image: url(https://cdn.shopify.com/s/files/1/0573/2309/4216/products/LosAngeles_SandGold_001.png?v=1650876856)"></div>
+      <div class="card__content">
+        <h3 class="card__heading">Studio 3 Headphones</h3>
+        <p class="card__category">$349.95</p>
+      </div>
+    </a>
+    <a class="card" href="#">
+      <div class="card__background" style="background-image: url(https://www.jabra.com/-/media/Images/Products/Jabra-Elite-45h/Product/elite_45e_black_1.png?la=en&hash=A85C4F3F4F1EC7C4A288352865FEF834D32F8EE4)"></div>
+      <div class="card__content">
+        <h3 class="card__heading">Solo Pro Headphones</h3>
+        <p class="card__category">$299.95</p>
+      </div>
+    </li>
+  <div>
+</section>
+
+</body>
+</html>
